@@ -1186,3 +1186,8 @@ html.SpicyLyrics_WindowHidden :is(#SpicyLyricsPage, #SpicyLyricsNPVCard) *::befo
 html.SpicyLyrics_WindowHidden :is(#SpicyLyricsPage, #SpicyLyricsNPVCard) *::after {
   animation-play-state: paused !important;
 }
+
+/* Profile menu: only our row is lit while hovered (see registerSettingsMenu). */
+#context-menu .SpicyLyricsMenuHover > [data-focused]:not(#SpicyLyricsSettingsMenuItem) {
+  background-color: transparent;
+}
